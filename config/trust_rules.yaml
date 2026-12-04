@@ -1,0 +1,22 @@
+# Trust score: starts at 100, each matching signal subtracts points.
+start: 100
+trust_flag:
+  Trusted: 0
+  Needs Review: 30
+  Authority Unclear: 30
+  Untrusted Content Detected: 60
+quality_flags:
+  conflicting_threshold: 15
+  different_version: 15
+  outdated_process_name: 15
+  missing_owner: 10
+  missing_effective_date: 10
+  no_approving_authority: 10
+  unverified_note: 10
+  injection_detected: 30
+bands:
+  Green: 75
+  Amber: 40
+  Red: 0
+# Passages with a Red score, or with injection text, go to the admin quarantine queue
+quarantine_on_red: true
